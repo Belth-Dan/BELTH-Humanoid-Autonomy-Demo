@@ -8,6 +8,12 @@ BELTH BV is a Belgian technology company that has developed a universal, locally
 
 Our technology is designed to transform supported robot capabilities into complete autonomous missions.
 
+## Watch BELTH Autonomy in Action
+
+[**Watch the full DR2 demonstration on the official BELTH website →**](https://belth.net/en/humanoid-autonomy-demo)
+
+One START. Six verified mission steps. One central autonomous recovery. Zero additional operator commands.
+
 ## One Mission Autonomy. One Universal Recovery Architecture.
 
 The robot manufacturer provides the physical capabilities.

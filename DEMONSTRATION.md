@@ -12,6 +12,8 @@ The physical assignment was selected as a practical test environment for the aut
 
 **The demonstration is about the intelligence coordinating the robot, not the refrigerator itself.**
 
+[**Watch the full DR2 demonstration on the official BELTH website →**](https://belth.net/en/humanoid-autonomy-demo)
+
 ## Mission Objectives
 
 The robot was required to:
