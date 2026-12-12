@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1112" viewBox="0 0 1200 1112" role="img" aria-labelledby="belth-recovery-title belth-recovery-desc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+  <title id="belth-recovery-title">BELTH DR2 — The mission continues. Recorded central mission recovery.</title>
+  <desc id="belth-recovery-desc">Vertical timeline of the central mission recovery recorded during the BELTH DR2 demonstration. At 00:28.5 mission time an execution failure was detected: the arrival orientation was outside the required tolerance. At 00:28.5 one central recovery was selected. At 00:32.0 the affected mission step was resumed from the current robot state. At 00:37.8 the corrected arrival was verified and autonomous mission execution continued. At 18:47.6 the mission was done, with all six execution steps verified. Original mission preserved. No additional operator commands. Actual DR2 recorded events in ROS 2 / Gazebo. Timestamps show elapsed mission time, not playback time of the 4× video.</desc>
+
+  <!-- Card -->
+  <rect x="1" y="1" width="1198" height="1110" rx="28" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="2"/>
+
+  <!-- Company name -->
+  <text x="80" y="64" font-size="26" font-weight="700" letter-spacing="6" fill="#111111">BELTH</text>
+
+  <!-- Headline -->
+  <text x="600" y="172" text-anchor="middle" font-size="72" font-weight="700" letter-spacing="-1.5" fill="#111111">The mission continues<tspan fill="#FF5733">.</tspan></text>
+  <text x="600" y="217" text-anchor="middle" font-size="22" font-weight="400" fill="#71717A">One recorded central mission recovery — DR2</text>
+
+  <!-- Timeline panel: light grey -->
+  <rect x="80" y="252" width="1040" height="630" rx="20" fill="#F4F4F5"/>
+
+  <!-- Column labels -->
+  <g font-size="16" font-weight="700" letter-spacing="3" fill="#111111">
+    <text x="335" y="297" text-anchor="end">MISSION TIME</text>
+    <text x="420" y="297">RECORDED EVENT</text>
+  </g>
+
+  <!-- Event rows: white, the central recovery marked with the accent, MISSION DONE in black -->
+  <g fill="#FFFFFF">
+    <rect x="104" y="318" width="992" height="92" rx="14"/>
+    <rect x="104" y="430" width="992" height="92" rx="14"/>
+    <rect x="104" y="542" width="992" height="92" rx="14"/>
+    <rect x="104" y="654" width="992" height="92" rx="14"/>
+  </g>
+  <rect x="104" y="444" width="6" height="64" fill="#FF5733"/>
+  <rect x="104" y="766" width="992" height="92" rx="14" fill="#111111"/>
+
+  <!-- Timeline rail: solid through the recovery, dashed across the remaining mission time -->
+  <line x1="376" y1="347" x2="376" y2="683" stroke="#111111" stroke-width="2" stroke-linecap="round"/>
+  <line x1="376" y1="697" x2="376" y2="760" stroke="#111111" stroke-width="2" stroke-linecap="round" stroke-dasharray="1 7"/>
+
+  <!-- Timeline markers -->
+  <rect x="370" y="341" width="12" height="12" fill="#111111"/>
+  <rect x="369" y="452" width="14" height="14" fill="#FF5733"/>
+  <rect x="370" y="565" width="12" height="12" fill="#111111"/>
+  <rect x="370" y="677" width="12" height="12" fill="#111111"/>
+  <rect x="370" y="789" width="12" height="12" fill="#FFFFFF"/>
+
+  <!-- Mission time -->
+  <g text-anchor="end" font-size="28" font-weight="700" fill="#111111">
+    <text x="332" y="356">00:28.5</text>
+    <text x="332" y="468">00:28.5</text>
+    <text x="332" y="580">00:32.0</text>
+    <text x="332" y="692">00:37.8</text>
+    <text x="332" y="804" fill="#FFFFFF">18:47.6</text>
+  </g>
+
+  <!-- Recorded events -->
+  <g font-size="24" font-weight="700" fill="#111111">
+    <text x="420" y="356">Execution failure detected</text>
+    <text x="420" y="468">Central recovery selected</text>
+    <text x="420" y="580">Mission step resumed</text>
+    <text x="420" y="692">Corrected arrival verified</text>
+    <text x="420" y="804" fill="#FFFFFF">MISSION DONE</text>
+  </g>
+  <g font-size="18" font-weight="400" fill="#71717A">
+    <text x="420" y="388">Arrival orientation outside the required tolerance.</text>
+    <text x="420" y="500">One central recovery. No operator command involved.</text>
+    <text x="420" y="612">Affected mission step resumed from the current robot state.</text>
+    <text x="420" y="724">Autonomous mission execution continues.</text>
+    <text x="420" y="836" fill="#E4E4E7">All six execution steps verified.</text>
+  </g>
+
+  <!-- Outcome statements: soft grey -->
+  <g fill="#E4E4E7">
+    <rect x="80" y="906" width="510" height="76" rx="20"/>
+    <rect x="610" y="906" width="510" height="76" rx="20"/>
+  </g>
+  <g text-anchor="middle" font-size="21" font-weight="600" fill="#111111">
+    <text x="335" y="951">Original mission preserved.</text>
+    <text x="865" y="951">No additional operator commands.</text>
+  </g>
+
+  <!-- Footer -->
+  <g text-anchor="middle" font-size="17" font-weight="400" fill="#71717A">
+    <text x="600" y="1038">Actual DR2 recorded events — ROS 2 / Gazebo.</text>
+    <text x="600" y="1064">Timestamps show elapsed mission time, not playback time of the 4× video.</text>
+  </g>
+</svg>

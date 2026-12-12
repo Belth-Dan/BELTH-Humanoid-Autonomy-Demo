@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1160" viewBox="0 0 1400 1160" role="img" aria-labelledby="belth-timeline-title belth-timeline-desc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+  <title id="belth-timeline-title">BELTH DR2 — From START to DONE. Complete autonomous mission timeline.</title>
+  <desc id="belth-timeline-desc">Vertical timeline of the complete autonomous DR2 mission, from START to DONE, in elapsed mission time. 00:00 mission START accepted. 00:28 execution failure detected. 00:28 central recovery selected. 00:32 mission step resumed. 00:37 corrected arrival verified. 05:14 door opening verified. 06:00 collection location reached. 12:35 object placement verified. 12:55 closing position verified. 18:38 door closure verified. 18:47 MISSION DONE. The four events from 00:28 to 00:37 are highlighted as the one central recovery. Times are rounded down to whole seconds and show mission time, not playback time of the 4× video. ROS 2 / Gazebo, DR2, 10 December 2026.</desc>
+
+  <!-- Card -->
+  <rect x="1" y="1" width="1398" height="1158" rx="28" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="2"/>
+
+  <!-- Company name -->
+  <text x="96" y="68" font-size="28" font-weight="700" letter-spacing="6.5" fill="#111111">BELTH</text>
+
+  <!-- Headline -->
+  <text x="700" y="180" text-anchor="middle" font-size="76" font-weight="700" letter-spacing="-1.5" fill="#111111">From START to DONE<tspan fill="#FF5733">.</tspan></text>
+  <text x="700" y="227" text-anchor="middle" font-size="24" font-weight="400" fill="#71717A">Complete autonomous mission — DR2</text>
+
+  <!-- Timeline panel: light grey -->
+  <rect x="96" y="258" width="1208" height="728" rx="20" fill="#F4F4F5"/>
+
+  <!-- Central recovery highlight: white, with a black label -->
+  <rect x="120" y="373" width="1160" height="240" rx="16" fill="#FFFFFF"/>
+  <rect x="1000" y="385" width="260" height="38" rx="19" fill="#111111"/>
+  <text x="1131.25" y="410" text-anchor="middle" font-size="17" font-weight="700" letter-spacing="2.5" fill="#FFFFFF">CENTRAL RECOVERY</text>
+
+  <!-- Final milestone: black -->
+  <rect x="120" y="919" width="1160" height="50" rx="14" fill="#111111"/>
+
+  <!-- Column labels -->
+  <g font-size="18" font-weight="700" letter-spacing="3" fill="#111111">
+    <text x="433" y="304" text-anchor="end">MISSION TIME</text>
+    <text x="530" y="304">RECORDED MILESTONE</text>
+  </g>
+
+  <!-- Timeline rail -->
+  <line x1="480" y1="343" x2="480" y2="915" stroke="#111111" stroke-width="2" stroke-linecap="round"/>
+  <line x1="480" y1="403" x2="480" y2="583" stroke="#FF5733" stroke-width="4"/>
+
+  <!-- Timeline markers -->
+  <g fill="#111111">
+    <rect x="474" y="337" width="12" height="12"/>
+    <rect x="474" y="397" width="12" height="12"/>
+    <rect x="474" y="517" width="12" height="12"/>
+    <rect x="474" y="577" width="12" height="12"/>
+    <rect x="474" y="637" width="12" height="12"/>
+    <rect x="474" y="697" width="12" height="12"/>
+    <rect x="474" y="757" width="12" height="12"/>
+    <rect x="474" y="817" width="12" height="12"/>
+    <rect x="474" y="877" width="12" height="12"/>
+  </g>
+  <rect x="474" y="937" width="12" height="12" fill="#FFFFFF"/>
+  <rect x="473" y="456" width="14" height="14" fill="#FF5733"/>
+
+  <!-- Mission time -->
+  <g text-anchor="end" font-size="26" font-weight="700" fill="#111111">
+    <text x="430" y="352">00:00</text>
+    <text x="430" y="412">00:28</text>
+    <text x="430" y="472">00:28</text>
+    <text x="430" y="532">00:32</text>
+    <text x="430" y="592">00:37</text>
+    <text x="430" y="652">05:14</text>
+    <text x="430" y="712">06:00</text>
+    <text x="430" y="772">12:35</text>
+    <text x="430" y="832">12:55</text>
+    <text x="430" y="892">18:38</text>
+    <text x="430" y="952" fill="#FFFFFF">18:47</text>
+  </g>
+
+  <!-- Recorded milestones -->
+  <g font-size="24" font-weight="400" fill="#111111">
+    <text x="530" y="352">Mission START accepted</text>
+    <text x="530" y="412">Execution failure detected</text>
+    <text x="530" y="472">Central recovery selected</text>
+    <text x="530" y="532">Mission step resumed</text>
+    <text x="530" y="592">Corrected arrival verified</text>
+    <text x="530" y="652">Door opening verified</text>
+    <text x="530" y="712">Collection location reached</text>
+    <text x="530" y="772">Object placement verified</text>
+    <text x="530" y="832">Closing position verified</text>
+    <text x="530" y="892">Door closure verified</text>
+    <text x="530" y="952" font-weight="700" fill="#FFFFFF">MISSION DONE</text>
+  </g>
+
+  <!-- Footer -->
+  <g text-anchor="middle" font-size="19" font-weight="400" fill="#71717A">
+    <text x="700" y="1032">Elapsed mission time — rounded down to whole seconds.</text>
+    <text x="700" y="1060">Timestamps show mission time, not playback time of the 4× video.</text>
+    <text x="700" y="1104">ROS 2 / Gazebo <tspan fill="#FF5733">·</tspan> DR2 <tspan fill="#FF5733">·</tspan> 10 December 2026</text>
+  </g>
+</svg>

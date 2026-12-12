@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="440" viewBox="0 0 1600 440" role="img" aria-labelledby="belth-header-title belth-header-desc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+  <title id="belth-header-title">BELTH — Universal autonomy. Complete missions.</title>
+  <desc id="belth-header-desc">Banner for BELTH, Belgian technology. Humanoid robot intelligence. Universal autonomy. Complete missions. The robot provides the physical skills. BELTH provides the autonomy. Mission intelligence, central recovery and local autonomy.</desc>
+
+  <!-- Card -->
+  <rect x="1" y="1" width="1598" height="438" rx="28" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="2"/>
+
+  <!-- Top band: light grey -->
+  <path d="M2 88 V30 A28 28 0 0 1 30 2 H1570 A28 28 0 0 1 1598 30 V88 Z" fill="#F4F4F5"/>
+
+  <!-- Bottom band: black, set inside the card so the card edge stays visible on dark pages -->
+  <rect x="16" y="364" width="1568" height="60" rx="18" fill="#111111"/>
+
+  <!-- Company name -->
+  <text x="96" y="57" font-size="30" font-weight="700" letter-spacing="7" fill="#111111">BELTH</text>
+  <text x="1507" y="54" text-anchor="end" font-size="20" font-weight="700" letter-spacing="3.5" fill="#111111">BELGIAN TECHNOLOGY</text>
+
+  <!-- Eyebrow -->
+  <text x="802.5" y="128" text-anchor="middle" font-size="22" font-weight="700" letter-spacing="5" fill="#71717A">HUMANOID ROBOT INTELLIGENCE</text>
+
+  <!-- Headline -->
+  <g text-anchor="middle" font-size="68" font-weight="700" letter-spacing="-1.5" fill="#111111">
+    <text x="800" y="198">Universal autonomy<tspan fill="#FF5733">.</tspan></text>
+    <text x="800" y="268">Complete missions<tspan fill="#FF5733">.</tspan></text>
+  </g>
+
+  <!-- Supporting statement -->
+  <g text-anchor="middle" font-size="24">
+    <text x="800" y="310" font-weight="400" fill="#71717A">The robot provides the physical skills.</text>
+    <text x="800" y="341" font-weight="600" fill="#111111">BELTH provides the autonomy.</text>
+  </g>
+
+  <!-- Bottom band labels -->
+  <text x="801.7" y="402" text-anchor="middle" font-size="22" font-weight="700" letter-spacing="3.4" fill="#FFFFFF">MISSION INTELLIGENCE <tspan fill="#FF5733">·</tspan> CENTRAL RECOVERY <tspan fill="#FF5733">·</tspan> LOCAL AUTONOMY</text>
+</svg>

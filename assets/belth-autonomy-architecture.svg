@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1100" viewBox="0 0 1200 1100" role="img" aria-labelledby="belth-arch-title belth-arch-desc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+  <title id="belth-arch-title">BELTH Autonomy Architecture — from mission objectives to verified execution</title>
+  <desc id="belth-arch-desc">Conceptual overview in three horizontal layers. Top layer: the operator provides mission objectives, which pass down to the central layer. Central layer: the BELTH Autonomy Brain, with four functional responsibilities: mission organisation, capability coordination, outcome verification and central mission recovery. One central mission autonomy, one universal recovery architecture. Bottom layer: OEM robot capabilities: navigation, manipulation and sensing. Capability coordination flows down from the BELTH layer to the OEM layer, and execution feedback flows back up. Locally operating autonomy. Conceptual technology overview, not an internal implementation diagram. Demonstrated in ROS 2 / Gazebo; physical robot validation pending.</desc>
+
+  <!-- Card -->
+  <rect x="1" y="1" width="1198" height="1098" rx="28" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="2"/>
+
+  <!-- Title -->
+  <text x="600.5" y="96" text-anchor="middle" font-size="40" font-weight="700" letter-spacing="1" fill="#111111">BELTH AUTONOMY ARCHITECTURE</text>
+  <text x="600" y="136" text-anchor="middle" font-size="22" font-weight="400" fill="#71717A">From mission objectives to verified execution</text>
+
+  <!-- Layer 1: Operator (light grey) -->
+  <rect x="80" y="176" width="1040" height="116" rx="20" fill="#F4F4F5"/>
+  <text x="601.5" y="218" text-anchor="middle" font-size="18" font-weight="700" letter-spacing="3" fill="#111111">OPERATOR</text>
+  <rect x="455" y="234" width="290" height="42" rx="21" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1.5"/>
+  <text x="600" y="262" text-anchor="middle" font-size="20" font-weight="400" fill="#111111">Mission objectives</text>
+
+  <!-- Flow: Operator to BELTH -->
+  <line x1="600" y1="300" x2="600" y2="317" stroke="#111111" stroke-width="2" stroke-linecap="round"/>
+  <polygon points="600,327 594,315 606,315" fill="#111111"/>
+
+  <!-- Layer 2: BELTH Autonomy Brain (black header, white body) -->
+  <rect x="80" y="334" width="1040" height="322" rx="20" fill="#111111"/>
+  <text x="601" y="388" text-anchor="middle" font-size="30" font-weight="700" letter-spacing="2" fill="#FFFFFF">BELTH AUTONOMY BRAIN</text>
+  <rect x="580" y="404" width="40" height="4" fill="#FF5733"/>
+  <path d="M83 428 H1117 V635 A18 18 0 0 1 1099 653 H101 A18 18 0 0 1 83 635 Z" fill="#FFFFFF"/>
+
+  <!-- Four functional responsibilities, presented as facets of one layer -->
+  <g fill="#F4F4F5">
+    <rect x="116" y="448" width="230" height="100" rx="14"/>
+    <rect x="362" y="448" width="230" height="100" rx="14"/>
+    <rect x="608" y="448" width="230" height="100" rx="14"/>
+    <rect x="854" y="448" width="230" height="100" rx="14"/>
+  </g>
+  <g text-anchor="middle" font-size="20" font-weight="600" fill="#111111">
+    <text x="231" y="493">Mission</text>
+    <text x="231" y="519">organisation</text>
+    <text x="477" y="493">Capability</text>
+    <text x="477" y="519">coordination</text>
+    <text x="723" y="493">Outcome</text>
+    <text x="723" y="519">verification</text>
+    <text x="969" y="493">Central mission</text>
+    <text x="969" y="519">recovery</text>
+  </g>
+
+  <g text-anchor="middle" font-size="20" font-weight="400" fill="#111111">
+    <text x="600" y="596">One central mission autonomy.</text>
+    <text x="600" y="624">One universal recovery architecture.</text>
+  </g>
+
+  <!-- Flows between BELTH and the OEM layer -->
+  <line x1="470" y1="666" x2="470" y2="743" stroke="#111111" stroke-width="2" stroke-linecap="round"/>
+  <polygon points="470,755 464,743 476,743" fill="#111111"/>
+  <text x="448" y="717" text-anchor="end" font-size="19" font-weight="400" fill="#111111">Capability coordination</text>
+
+  <line x1="730" y1="754" x2="730" y2="677" stroke="#111111" stroke-width="2" stroke-linecap="round"/>
+  <polygon points="730,665 724,677 736,677" fill="#111111"/>
+  <text x="752" y="717" text-anchor="start" font-size="19" font-weight="400" fill="#111111">Execution feedback</text>
+
+  <!-- Layer 3: OEM robot capabilities (soft grey with white cards) -->
+  <rect x="80" y="764" width="1040" height="170" rx="20" fill="#E4E4E7"/>
+  <text x="601.5" y="808" text-anchor="middle" font-size="18" font-weight="700" letter-spacing="3" fill="#111111">OEM ROBOT CAPABILITIES</text>
+  <g fill="#FFFFFF">
+    <rect x="116" y="830" width="306" height="72" rx="12"/>
+    <rect x="447" y="830" width="306" height="72" rx="12"/>
+    <rect x="778" y="830" width="306" height="72" rx="12"/>
+  </g>
+  <g text-anchor="middle" font-size="20" font-weight="600" fill="#111111">
+    <text x="269" y="873">Navigation</text>
+    <text x="600" y="873">Manipulation</text>
+    <text x="931" y="873">Sensing</text>
+  </g>
+
+  <!-- Footer -->
+  <g stroke="#E4E4E7" stroke-width="2" stroke-linecap="round">
+    <line x1="80" y1="986" x2="356" y2="986"/>
+    <line x1="844" y1="986" x2="1120" y2="986"/>
+  </g>
+  <rect x="376" y="966" width="448" height="40" rx="20" fill="#111111"/>
+  <text x="601.5" y="992" text-anchor="middle" font-size="16" font-weight="700" letter-spacing="3" fill="#FFFFFF">LOCALLY OPERATING AUTONOMY</text>
+  <g text-anchor="middle" font-size="17" font-weight="400" fill="#71717A">
+    <text x="600" y="1042">Conceptual technology overview — not an internal implementation diagram.</text>
+    <text x="600" y="1068">Demonstrated in ROS 2 / Gazebo. Physical robot validation pending.</text>
+  </g>
+</svg>
