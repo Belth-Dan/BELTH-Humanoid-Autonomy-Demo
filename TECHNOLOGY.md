@@ -63,7 +63,7 @@ It does not require:
 
 - A cloud connection.
 - A remote data centre.
-- Training a new AI model to run the autonomy system.
+- Training a new model to run the autonomy system.
 
 This architecture is intended to support local deployment, operational independence and integration with existing robotic platforms.
 

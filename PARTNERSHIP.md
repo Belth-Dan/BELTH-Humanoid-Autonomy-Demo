@@ -92,7 +92,7 @@ Physical robot validation remains the next milestone.
 
 ## Local Autonomy
 
-BELTH's autonomy system operates locally without requiring a cloud connection, a remote data centre or the training of a new AI model to run the autonomy system.
+BELTH's autonomy system operates locally without requiring a cloud connection, a remote data centre or the training of a new model to run the autonomy system.
 
 The architecture is intended to support integration with existing robotic platforms and their available physical capabilities.
 
